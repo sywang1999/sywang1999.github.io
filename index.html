@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaoying Wang</title>
+<meta name="description" content="Shaoying Wang is a Ph.D. candidate in Computer Science at Florida State University working on wireless sensing, signal processing and machine learning on sensor data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Layout: a sticky side rail (identity, links, section nav) beside one reading column; stacks on phones. */
+:root{color-scheme:light;--bg:#fbfcfd;--surface:#f0f4f8;--ink:#16202b;--muted:#566473;--line:#d9e1ea;--accent:#2f6db0;
+  --display:"Source Serif 4",Georgia,"Times New Roman",serif;--body:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--body);-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+.page{max-width:1040px;margin:0 auto;padding:56px 24px 72px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px}
+section{padding-top:8px;margin-bottom:44px;scroll-margin-top:24px}
+h2{font-size:22px;font-weight:600;padding-bottom:8px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.tag{font:500 12px/1 var(--mono);letter-spacing:.02em;color:var(--muted)}
+@media (max-width:760px){.page{grid-template-columns:1fr;gap:28px;padding:32px 18px 56px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+.rail{position:sticky;top:40px;align-self:start;display:flex;flex-direction:column;gap:22px}
+.rail .photo{display:block;width:200px;height:200px;object-fit:cover;border-radius:6px;margin-bottom:18px}
+.rail h1{font-size:30px;font-weight:600;line-height:1.15}
+.rail .role{color:var(--muted);font-size:14.5px;line-height:1.5;margin:8px 0 0}
+.rail .mail{font:400 13px/1.5 var(--mono);word-break:break-all}
+.rail nav{display:flex;flex-direction:column;gap:7px;border-top:1px solid var(--line);padding-top:18px}
+.rail nav a{color:var(--ink);text-decoration:none;font-size:14.5px}
+.rail nav a:hover{color:var(--accent)}
+@media (max-width:760px){.rail{position:static;gap:14px}.rail .photo{width:132px;height:132px;margin-bottom:12px}.rail nav{flex-direction:row;flex-wrap:wrap;gap:6px 16px;padding-top:14px}}
+</style>
+<aside class="rail">
+  <div>
+    <img class="photo" src="profile.jpg" alt="Portrait of Shaoying Wang" width="200" height="200">
+    <h1>Shaoying Wang</h1>
+    <p class="role">Ph.D. candidate in Computer Science<br>Florida State University</p>
+  </div>
+  <div class="mail"><a href="mailto:sw22bh@fsu.edu">sw22bh@fsu.edu</a><br><span class="tag">Tallahassee, FL</span></div>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#publications">Publications</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Education &amp; experience</a>
+    <a href="#honors">Awards &amp; service</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</aside>
+
+<main>
+
+<style>
+#about p{max-width:42em;margin:0 0 14px}
+.seeking{display:inline-block;margin-top:6px;padding:9px 14px;background:var(--surface);border-left:3px solid var(--accent);font-size:15px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.topics li{font:400 12.5px/1 var(--mono);padding:7px 10px;border:1px solid var(--line);border-radius:3px;color:var(--muted)}
+</style>
+<section id="about" aria-labelledby="about-h">
+  <h2 id="about-h">About</h2>
+  <p>I am a Ph.D. candidate in Computer Science at Florida State University, advised by <a href="https://www.cs.fsu.edu/~xzhang/">Dr. Xiaonan Zhang</a>. My research interests are in wireless sensing and mobile computing. I design and build sensing systems that combine signal processing with machine learning, and more recently with large language models.</p>
+  <p>Before my Ph.D. I worked as a hardware engineer on consumer wearables.</p>
+  <p class="seeking">I am looking for an internship for summer 2027.</p>
+  <ul class="topics" aria-label="Research interests">
+    <li>wireless sensing</li>
+    <li>mobile computing</li>
+    <li>speech recognition</li>
+    <li>speaker diarization</li>
+    <li>large language models</li>
+    <li>human pose estimation</li>
+    <li>ML on sensor data</li>
+  </ul>
+</section>
+
+<style>
+.pubs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:26px}
+.pubs li{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start}
+.pubs li.nofig{grid-template-columns:minmax(0,1fr)}
+.pubs .venue{display:block;margin-bottom:5px}
+.pubs h3{font-size:17.5px;font-weight:600;line-height:1.35}
+.pubs p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.pubs strong{color:var(--ink);font-weight:600}
+.pubs .links{margin-top:6px;font:400 13px var(--mono)}
+.pubs .fig{display:block;width:100%;height:auto;padding:8px;background:#fff;border:1px solid var(--line);border-radius:4px}
+h3.sub{font:600 13px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+@media (max-width:760px){.pubs li{grid-template-columns:minmax(0,1fr);gap:12px}.pubs .fig{max-width:360px}}
+</style>
+<section id="publications" aria-labelledby="pub-h">
+  <h2 id="pub-h">Publications</h2>
+  <h3 class="sub">Papers</h3>
+  <ol class="pubs">
+    <li>
+      <div>
+        <span class="venue tag">INFOCOM 2026</span>
+        <h3>Who Speaks What from Afar: Eavesdropping In-Person Conversations via mmWave Sensing</h3>
+        <p><strong>Shaoying Wang</strong>, Hansong Zhou, Yukun Yuan, Xiaonan Zhang. IEEE Conference on Computer Communications (INFOCOM), 2026.</p>
+        <p class="links"><a href="https://arxiv.org/abs/2512.09285">arXiv:2512.09285</a></p>
+      </div>
+      <img class="fig" src="images/infocom26-scenario.png" width="843" height="469" loading="lazy" alt="Attack scenario from the paper: a mmWave radar outside a soundproof room picks up vibrations of everyday objects near two speakers and recovers what each of them said.">
+    </li>
+    <li>
+      <div>
+        <span class="venue tag">INFOCOM Workshop 2026</span>
+        <h3>Resilient Percentile-Driven Spectrum Sharing for NTN–TN Coexistence</h3>
+        <p><strong>Shaoying Wang</strong>, Beatriz Lorenzo, Ming Li, Linke Guo, Xiaonan Zhang. IEEE INFOCOM Workshops (RI-NTNs), 2026.</p>
+      </div>
+      <img class="fig" src="images/infocom26ws-ntn.png" width="1000" height="609" loading="lazy" alt="System and attack models from the paper: satellites, base stations and users sharing uplink spectrum, and compromised devices sending malicious reports to the integrated controller.">
+    </li>
+    <li>
+      <div>
+        <span class="venue tag">INFOCOM Workshop 2024</span>
+        <h3>A Vibration Signal Enhancement Scheme for mmWave-based Sound Eavesdropping</h3>
+        <p><strong>Shaoying Wang</strong>, Xiaonan Zhang. IEEE INFOCOM Workshops (DeepWireless), 2024.</p>
+      </div>
+      <img class="fig" src="images/infocom24ws-overview.png" width="1000" height="446" loading="lazy" alt="Overview from the paper: a mmWave sensor observes vibrating objects near people talking, followed by target localization, speech activity detection, constrained circle fitting and a U-Net denoising network.">
+    </li>
+    <li>
+      <div>
+        <span class="venue tag">MobiHoc 2023</span>
+        <h3>Waste Not, Want Not: Service Migration-Assisted Federated Intelligence for Multi-Modality Mobile Edge Computing</h3>
+        <p>Hansong Zhou, <strong>Shaoying Wang</strong>, Chutian Jiang, Xiaonan Zhang, Linke Guo, Yukun Yuan. ACM MobiHoc, 2023.</p>
+      </div>
+      <img class="fig" src="images/mobihoc23-system.png" width="750" height="506" loading="lazy" alt="System overview from the paper: an edge server coordinates edge nodes and mobile devices that train text, vision and audio models, with arrows for status reports, upload decisions and service migration.">
+    </li>
+  </ol>
+  <h3 class="sub" style="margin-top:28px">Posters</h3>
+  <ol class="pubs">
+    <li class="nofig">
+      <div>
+        <span class="venue tag">SenSys 2025</span>
+        <h3>Poster Abstract: Non-Intrusive Speaker Diarization via mmWave Sensing</h3>
+        <p><strong>Shaoying Wang</strong>, Hansong Zhou, Yukun Yuan, Xiaonan Zhang. ACM Conference on Embedded Networked Sensor Systems (SenSys), 2025.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<style>
+.proj{display:flex;flex-direction:column;gap:26px}
+.proj article{border-left:2px solid var(--line);padding-left:18px}
+.proj h3{font-size:18px;font-weight:600;line-height:1.35}
+.proj .status{display:block;margin:5px 0 8px}
+.proj p{margin:0;max-width:42em}
+.proj ul{margin:8px 0 0;padding-left:18px;max-width:42em}
+.proj li{margin-bottom:4px}
+.proj .fig{display:block;width:100%;max-width:520px;height:auto;margin-top:14px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:4px}
+</style>
+<section id="research" aria-labelledby="res-h">
+  <h2 id="res-h">Research</h2>
+  <div class="proj">
+    <article>
+      <h3>Remote speech sensing with mmWave radar</h3>
+      <span class="status tag">Published · IEEE INFOCOM 2026</span>
+      <p>People talking in a room make nearby objects vibrate. This system reads those vibrations with a radar placed outside the room and works out who said what in a multi-speaker conversation.</p>
+      <img class="fig" src="images/infocom26-system.png" width="1600" height="519" loading="lazy" alt="System overview from the paper: reflected mmWave signals pass through target object detection and vibration extraction, then speaker distinction and signal enhancement, producing speaker labels and recovered speech.">
+    </article>
+    <article>
+      <h3>Ongoing work</h3>
+      <span class="status tag">In progress</span>
+      <p>Speech recognition from radar signals, and radar-based 3D human pose estimation. Details will be added once the work is published.</p>
+    </article>
+  </div>
+</section>
+
+<style>
+.rows{display:flex;flex-direction:column;gap:14px;margin:0 0 26px}
+.rows > div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px}
+.rows .when{padding-top:5px}
+.rows b{font-weight:600}
+.rows span.note{display:block;color:var(--muted);font-size:14.5px}
+@media (max-width:520px){.rows > div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="experience" aria-labelledby="exp-h">
+  <h2 id="exp-h">Education &amp; experience</h2>
+  <h3 class="sub">Education</h3>
+  <div class="rows">
+    <div><span class="when tag">2023 – 2028</span><div><b>Florida State University</b>, Ph.D. in Computer Science<span class="note">Advisor: <a href="https://www.cs.fsu.edu/~xzhang/">Dr. Xiaonan Zhang</a>. Expected July 2028.</span></div></div>
+    <div><span class="when tag">2021 – 2023</span><div><b>Cleveland State University</b>, Ph.D. studies in Computer Science<span class="note">Research on ECG-based pairing for consumer wearable devices. Transferred to Florida State University in 2023.</span></div></div>
+    <div><span class="when tag">2016 – 2020</span><div><b>Hebei University of Technology</b>, B.E. in Measurement, Control Technology and Instruments</div></div>
+  </div>
+  <h3 class="sub">Industry</h3>
+  <div class="rows">
+    <div><span class="when tag">2020 – 2021</span><div><b>Shanghai Wingtech Co., Ltd.</b>, Hardware Engineer<span class="note">Board-level debugging and PCB design for the Huawei Watch Kids 4 Pro, a 4G children’s smartwatch.</span></div></div>
+  </div>
+  <h3 class="sub">Teaching</h3>
+  <div class="rows" style="margin-bottom:0">
+    <div><span class="when tag">2024 – 2026</span><div><b>Florida State University</b>, Teaching Assistant</div></div>
+    <div><span class="when tag">2021 – 2023</span><div><b>Cleveland State University</b>, Teaching Assistant</div></div>
+  </div>
+</section>
+
+<style>
+.plain{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-direction:column;gap:8px}
+.plain li{padding-left:16px;position:relative}
+.plain li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1px;background:var(--accent)}
+.plain .note{color:var(--muted);font-size:14.5px}
+</style>
+<section id="honors" aria-labelledby="hon-h">
+  <h2 id="hon-h">Awards &amp; service</h2>
+  <h3 class="sub">Awards</h3>
+  <ul class="plain">
+    <li>N2Women Young Researcher Fellowship <span class="note">IEEE INFOCOM 2026</span></li>
+    <li>IEEE INFOCOM NSF Travel Grant</li>
+    <li>FSU College of Arts and Sciences Graduate Student Travel Award</li>
+    <li>FSU Conference Presentation Grant</li>
+  </ul>
+  <h3 class="sub">Reviewer</h3>
+  <ul class="plain">
+    <li>IEEE Transactions on Mobile Computing <span class="note">2025, 2026</span></li>
+    <li>IEEE Transactions on Audio, Speech and Language Processing <span class="note">2026</span></li>
+    <li>IEEE International Conference on Communications (ICC) <span class="note">2026</span></li>
+    <li>IEEE Conference on Communications and Network Security (CNS) <span class="note">2025</span></li>
+    <li>IEEE INFOCOM Poster <span class="note">2025</span></li>
+  </ul>
+  <h3 class="sub">Community</h3>
+  <div class="community">
+    <div>
+      <span class="tag">IEEE INFOCOM 2026 &middot; Tokyo, Japan</span>
+      <h3>N2Women Event: Growing as Researchers</h3>
+      <p class="role">Organizer and moderator</p>
+      <p>A panel on career development across different paths, covering research independence, mentorship and leadership.</p>
+      <p>I invited four panelists from academia and industry, coordinated with the conference organizers, promoted the event, and moderated the discussion.</p>
+    </div>
+    <img class="poster" src="images/n2women-infocom26.jpg" width="900" height="1273" alt="Poster of the N2Women event at IEEE INFOCOM 2026, a panel titled Growing as Researchers: Career Development Across Different Paths, held May 19, 2026 in Tokyo.">
+  </div>
+  <ul class="plain" style="margin:22px 0 0">
+    <li>IEEE ComSoc Student Member</li>
+  </ul>
+</section>
+
+<style>
+.community{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:28px;align-items:start}
+.community .tag{display:block;margin-bottom:5px}
+.community h3{font-size:17.5px;font-weight:600;line-height:1.35}
+.community p{margin:8px 0 0;font-size:15px;max-width:34em}
+.community .role{margin-top:4px;color:var(--muted);font-size:14.5px}
+.poster{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+@media (max-width:760px){.community{grid-template-columns:minmax(0,1fr);gap:14px}.poster{max-width:220px}}
+#contact p{max-width:42em;margin:0 0 10px}
+#contact .addr{font:400 15px var(--mono)}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+<section id="contact" aria-labelledby="con-h">
+  <h2 id="con-h">Contact</h2>
+  <p>The best way to reach me is email.</p>
+  <p class="addr"><a href="mailto:sw22bh@fsu.edu">sw22bh@fsu.edu</a></p>
+  <p>Department of Computer Science, Florida State University, Tallahassee, FL</p>
+</section>
+
+<footer>Last updated December 2026.</footer>
+
+</main>
+</div>
+</body>
+</html>
